@@ -1,0 +1,16 @@
+package mth.services;
+
+import org.springframework.stereotype.Service;
+import mth.models.Users;
+
+@Service
+public class UsersService {
+
+    public String signup(Users user) {
+        return "User registered: " + user.getUsername();
+    }
+
+    public String signin(Users user) {
+        return "User login successful: " + user.getUsername();
+    }
+}
